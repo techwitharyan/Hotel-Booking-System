@@ -89,7 +89,6 @@ This project was developed by **Code Crafters**.
 
 * **Team Leader**: Aryan Srivastava
 * **Team Members**:
-    * Shubham Kumar Pandey (Shubham.24scse1010042@galgotiasuniversity.ac.in)
     * Aryan Srivastava (Aryan.24SCSE1010496@galgotiasuniversity.ac.in)
-    * Devansh Kumar Gupta (devansh.24scse1011343@galgotiasuniversity.ac.in)
-    * Kartik Tomar (Kartik.24scse1010278@galgotiasuniversity.ac.in)
+    * Aditya Gupta (Aditya.24SCSE1010705@galgotiasuniversity.ac.in)
+    * Raunak Kumar (raunak.24scse1011101@galgotiasuniversity.ac.in)
